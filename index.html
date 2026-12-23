@@ -1,58 +1,61 @@
-# index.html
 <!doctype html>
 <html lang="fa" dir="rtl">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
-  <meta name="theme-color" content="#101827">
-  <title>مینی‌اپ سوم هوش</title>
-  <script src="https://tapi.bale.ai/miniapp.js?3"></script>
-  <style>
-    :root{color-scheme:dark;--bg:#101827;--card:#1b293b;--text:#f4f7fb;--muted:#a9b7c9;--accent:#5d9cec;--line:#34465d}
-    *{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font-family:Tahoma,Arial,sans-serif;padding:22px 16px 40px}
-    main{max-width:560px;margin:auto}.brand{font-size:13px;color:var(--muted);margin-bottom:8px}.hero{font-size:25px;font-weight:800;margin:0 0 8px}.sub{color:var(--muted);line-height:1.9;font-size:13px;margin:0 0 20px}
-    .card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:17px;margin:12px 0}.label{display:block;font-size:13px;margin:12px 0 7px;color:#d6e2f1}
-    input,textarea,select{width:100%;border:1px solid var(--line);border-radius:12px;background:#111d2c;color:var(--text);padding:13px;font:inherit;outline:none}
-    textarea{min-height:110px;resize:vertical;line-height:1.8}button{border:0;border-radius:13px;padding:14px 16px;background:var(--accent);color:#071321;font-weight:800;font:inherit;width:100%;margin-top:14px}
-    .hint{font-size:12px;line-height:1.9;color:var(--muted);margin-top:10px}.status{font-size:13px;min-height:24px;color:#9bd6a7;margin-top:12px}
-  </style>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#087765"><title>سوم هوش | مدیریت گروه‌ها</title>
+<style>
+:root{--bg:#101216;--panel:#1b1f26;--panel2:#222832;--line:#303640;--muted:#a9b0ba;--text:#f4f6f8;--green:#00b894;--green2:#087765;--red:#e45d67;--yellow:#e6b85c}*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font-family:Tahoma,"Noto Sans Arabic",sans-serif;line-height:1.75}button,input,textarea{font:inherit}button{cursor:pointer;border:0}.top{background:#087765;padding:17px 18px 22px;position:sticky;top:0;z-index:3;box-shadow:0 6px 24px #0005}.toprow{display:flex;align-items:center;justify-content:space-between}.brand{font-size:20px;font-weight:800}.sub{color:#d3f4ed;font-size:12px}.wrap{max-width:760px;margin:auto;padding:16px 14px 42px}.intro{background:linear-gradient(120deg,#00b894,#087765);padding:17px;border-radius:22px;margin:6px 0 18px;color:white}.section-title{font-size:16px;font-weight:800;margin:20px 2px 10px}.panel{background:var(--panel);border:1px solid var(--line);border-radius:20px;padding:15px;margin-bottom:12px}.row{display:flex;gap:10px;align-items:center}.between{justify-content:space-between}.muted{color:var(--muted);font-size:12px}.pill{font-size:11px;padding:3px 9px;border-radius:30px;background:#0c4e43;color:#8ef0d8}.pill.off{background:#40252b;color:#ffb6bc}.group{width:100%;text-align:right;background:var(--panel);color:var(--text);border:1px solid var(--line);padding:14px;border-radius:17px;margin:6px 0}.group:active,button:active{opacity:.8}.gtitle{font-weight:800}.gmeta{color:var(--muted);font-size:11px}.empty{text-align:center;padding:35px 12px;color:var(--muted)}.empty .emoji{font-size:42px}.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.stat{background:var(--panel2);border:1px solid var(--line);border-radius:16px;padding:13px}.stat .num{font-size:23px;font-weight:900;color:#54d9b8;direction:ltr;text-align:right}.stat .lbl{font-size:11px;color:var(--muted)}.tabs{display:flex;gap:7px;overflow:auto;padding:3px 0 12px}.tab{background:var(--panel2);color:var(--muted);padding:8px 14px;border-radius:30px;white-space:nowrap}.tab.active{background:#075e50;color:#fff}.cmd{display:flex;justify-content:space-between;gap:12px;align-items:center;border-bottom:1px solid var(--line);padding:10px 0}.cmd:last-child{border:0}.cmd code{color:#72e0c3;direction:ltr}.field{display:block;width:100%;background:#11151b;color:var(--text);border:1px solid var(--line);border-radius:12px;padding:11px;margin:6px 0 13px}.field:focus{outline:1px solid var(--green)}textarea.field{min-height:75px;resize:vertical}.btn{background:var(--green);color:#06251f;font-weight:800;border-radius:13px;padding:11px 16px}.btn.secondary{background:var(--panel2);color:var(--text);border:1px solid var(--line)}.btn.danger{background:#542b31;color:#ffd9dd}.btn.full{width:100%}.hidden{display:none!important}.notice{padding:12px 14px;border-radius:14px;background:#282c34;color:#c5cbd3;font-size:12px;margin:10px 0}.error{background:#3d252b;color:#ffc2c8}.success{background:#123b32;color:#9cf0d7}.headback{background:transparent;color:white;font-size:22px}.action{font-size:12px;color:var(--muted);padding:8px 0;border-bottom:1px solid var(--line)}.action:last-child{border:0}.foot{text-align:center;color:#6e7783;font-size:11px;margin:25px 0 5px}
+</style>
 </head>
 <body>
-<main>
-  <div class="brand">دستیار مدیریت ربات</div>
-  <h1 class="hero">مینی‌اپ سوم هوش</h1>
-  <p class="sub">تنظیم پیام خوش‌آمدگویی و پیام خروج گروه. ذخیره نهایی فقط پس از بررسی دسترسی مدیریتی شما توسط خود ربات انجام می‌شود.</p>
-  <section class="card">
-    <label class="label" for="chat">شناسه عددی گروه</label>
-    <input id="chat" inputmode="numeric" placeholder="مثلاً ‎-1001234567890">
-    <label class="label" for="kind">نوع تنظیم</label>
-    <select id="kind"><option value="welcome_text">پیام خوش‌آمدگویی</option><option value="goodbye_text">پیام خروج</option></select>
-    <label class="label" for="value">متن پیام</label>
-    <textarea id="value" maxlength="900" placeholder="مثلاً: به گروه سوم هوش خوش آمدی {name} 🌷"></textarea>
-    <div class="hint">برای خاموش‌کردن پیام، متن را خالی بگذار. متغیرهای قابل استفاده: {name} و {id}. پس از ارسال، پنجره مینی‌اپ بسته می‌شود.</div>
-    <button id="save">ارسال برای ذخیره در ربات</button>
-    <div class="status" id="status"></div>
-  </section>
-  <p class="hint">اگر این صفحه خارج از برنامه بله باز شده باشد، ارسال مستقیم ممکن است در دسترس نباشد. آن را از دکمه مینی‌اپ داخل گفت‌وگوی ربات باز کنید.</p>
+<header class="top"><div class="toprow"><div><div class="brand">سوم هوش</div><div class="sub">پنل مدیریت گروه‌ها</div></div><button class="headback" id="refresh" title="به‌روزرسانی">⟳</button></div></header>
+<main class="wrap">
+<div class="intro"><b>مدیریت گروه‌ها</b><div style="font-size:13px;margin-top:3px">گروه را انتخاب کن تا آمار، گزارش‌ها و دستورات فعال آن را ببینی.</div></div>
+<div id="notice" class="notice">در حال اتصال به سوم هوش…</div>
+<section id="listView"><div class="section-title">گروه‌های قابل مدیریت <span class="muted" id="groupCount"></span></div><div id="groups"></div></section>
+<section id="detailView" class="hidden">
+ <div class="row between" style="margin:8px 0 14px"><div><div class="muted">گروه انتخاب‌شده</div><div class="gtitle" id="groupTitle">—</div><div class="muted" id="groupId"></div></div><button class="btn secondary" id="back">بازگشت</button></div>
+ <div class="tabs"><button class="tab active" data-tab="stats">آمار و گزارش</button><button class="tab" data-tab="commands">دستورات</button><button class="tab" data-tab="settings">تنظیمات</button></div>
+ <div id="tab-stats">
+  <div class="section-title">آمار ۲۴ ساعت اخیر</div><div class="grid" id="todayStats"></div>
+  <div class="section-title">گزارش هفت روز اخیر</div><div class="grid" id="weekStats"></div>
+  <div class="section-title">اطلاعات کلی</div><div class="panel" id="groupInfo"></div>
+  <div class="section-title">آخرین اقدامات مدیریتی</div><div class="panel" id="actions"></div>
+ </div>
+ <div id="tab-commands" class="hidden"><div class="section-title">دستورات این گروه</div><div class="panel" id="commands"></div><div class="notice">وضعیت فعال بودن دستورها بر اساس قابلیت‌های ثبت‌شده در سورس نمایش داده می‌شود. اجرای دستور همچنان تابع سطح دسترسی مدیران گروه است.</div></div>
+ <div id="tab-settings" class="hidden">
+  <div class="section-title">تنظیمات گروه</div><div class="panel">
+   <label>متن خوش‌آمدگویی<textarea class="field" id="welcome" maxlength="900" placeholder="متن خوش‌آمد را بنویس…"></textarea></label>
+   <label>متن پیام خروج<textarea class="field" id="goodbye" maxlength="900" placeholder="متن خروج را بنویس…"></textarea></label>
+   <label>سقف پیام روزانه هر عضو (۰ = بدون محدودیت)<input class="field" id="daily" type="number" min="0" max="100000"></label>
+   <label>حداکثر طول پیام (۰ = بدون محدودیت)<input class="field" id="maxtext" type="number" min="0" max="4000"></label>
+   <label class="row" style="justify-content:flex-start"><input id="antispam" type="checkbox"> فعال‌سازی ضداسپم</label>
+   <button class="btn full" id="save">ذخیره تنظیمات</button>
+  </div>
+  <div class="notice">تنظیمات پس از ذخیره در دیتابیس ربات ثبت می‌شوند و فقط مدیر همان گروه اجازه تغییر دارد.</div>
+ </div>
+</section>
+<div class="foot">Som Hoosh • Group Management</div>
 </main>
 <script>
-(function(){
-  const app = window.Bale && window.Bale.WebApp ? window.Bale.WebApp : null;
-  if(app && typeof app.ready === 'function') app.ready();
-  if(app && typeof app.expand === 'function') app.expand();
-  const status = document.getElementById('status');
-  document.getElementById('save').addEventListener('click', function(){
-    const chatId = document.getElementById('chat').value.trim();
-    const key = document.getElementById('kind').value;
-    const value = document.getElementById('value').value;
-    if(!/^-?\d{4,20}$/.test(chatId)){status.textContent='شناسه گروه را به‌صورت عددی وارد کن.';return;}
-    if(value.length > 900){status.textContent='متن پیام بیش از حد طولانی است.';return;}
-    if(!app || typeof app.sendData !== 'function'){status.textContent='ارتباط با برنامه بله در دسترس نیست؛ صفحه را از داخل بله باز کن.';return;}
-    const payload = {action:'set_group_setting',chat_id:Number(chatId),key:key,value:value};
-    try{app.sendData(JSON.stringify(payload));status.textContent='درخواست ارسال شد؛ نتیجه را در گفت‌وگوی ربات ببین.';}
-    catch(e){status.textContent='ارسال انجام نشد. دوباره تلاش کن.';}
-  });
-})();
+// آدرس عمومی API را پس از راه‌اندازی تونل HTTPS در این قسمت قرار بده.
+const API_BASE = "";
+const $=id=>document.getElementById(id);let selected=null,detail=null;
+const webApp=(window.Bale&&window.Bale.WebApp)||(window.BaleWebApp)||null;
+if(webApp){try{webApp.ready&&webApp.ready();webApp.expand&&webApp.expand();}catch(e){}}
+function setNotice(msg,type=""){const n=$("notice");n.textContent=msg;n.className="notice "+type;}
+function initData(){return webApp&&webApp.initData?webApp.initData:"";}
+async function api(path,options={}){if(!API_BASE)throw new Error("آدرس API هنوز تنظیم نشده است. ابتدا API ربات را با HTTPS عمومی منتشر و مقدار API_BASE را در index.html وارد کن.");const res=await fetch(API_BASE+path,{...options,headers:{"Content-Type":"application/json","X-Bale-Init-Data":initData(),...(options.headers||{})}});const data=await res.json().catch(()=>({error:"پاسخ سرور قابل خواندن نیست."}));if(!res.ok)throw new Error(data.error||"خطای ارتباط با سرور");return data;}
+function statCard(label,value){return `<div class="stat"><div class="num">${Number(value||0).toLocaleString('fa-IR')}</div><div class="lbl">${label}</div></div>`;}
+function dateText(v){if(!v)return "—";return String(v).replace("T"," ").slice(0,16);}
+async function loadGroups(){setNotice("در حال دریافت فهرست گروه‌ها…");try{const d=await api("/api/groups");const list=d.groups||[];$("groupCount").textContent=`(${list.length})`;$("groups").innerHTML=list.length?list.map(g=>`<button class="group" data-id="${g.chat_id}"><div class="row between"><span class="gtitle">${esc(g.title)}</span><span class="pill ${g.is_active?'':'off'}">${g.is_active?'فعال':'غیرفعال'}</span></div><div class="gmeta">شناسه: ${g.chat_id} · پیام ثبت‌شده: ${Number(g.total_messages).toLocaleString('fa-IR')}</div><div class="gmeta">آخرین فعالیت: ${dateText(g.last_active_at)}</div></button>`).join(""):`<div class="panel empty"><div class="emoji">♧</div><b>گروهی پیدا نشد</b><div class="muted">ربات را به گروه اضافه کن و دسترسی مدیر گروه را به حساب خودت بده.</div></div>`;document.querySelectorAll(".group").forEach(b=>b.onclick=()=>openGroup(Number(b.dataset.id)));setNotice("اطلاعات گروه‌ها به‌روز است.","success");}catch(e){setNotice(e.message,"error");}}
+function esc(s){return String(s??"").replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));}
+async function openGroup(id){selected=id;try{setNotice("در حال بارگذاری گزارش گروه…");const d=await api(`/api/groups/${id}`);detail=d;$("listView").classList.add("hidden");$("detailView").classList.remove("hidden");renderDetail();setNotice("گزارش گروه دریافت شد.","success");}catch(e){setNotice(e.message,"error");}}
+function renderDetail(){const g=detail.group,s=detail.stats,c=detail.settings;$("groupTitle").textContent=g.title;$("groupId").textContent=`شناسه ${g.chat_id}${g.username?' · @'+g.username:''}`;$("todayStats").innerHTML=statCard("پیام‌های ۲۴ ساعت اخیر",s.today.messages)+statCard("کاربران فعال ۲۴ ساعت اخیر",s.today.active_users)+statCard("اقدامات مدیریتی",s.today.admin_actions)+statCard("کل پیام‌های ثبت‌شده",g.total_messages);$("weekStats").innerHTML=statCard("پیام‌های هفته",s.week.messages)+statCard("کاربران فعال هفته",s.week.active_users)+statCard("اقدامات مدیریتی",s.week.admin_actions)+statCard("کاربران یکتای ثبت‌شده",g.unique_users);$("groupInfo").innerHTML=`<div class="action">تاریخ ثبت گروه: ${dateText(g.first_seen)}</div><div class="action">آخرین فعالیت: ${dateText(g.last_active_at)}</div><div class="action">وضعیت گفت‌وگوی AI: ${c.ai_enabled?'فعال':'خاموش'}</div>`;$("actions").innerHTML=detail.actions.length?detail.actions.map(a=>`<div class="action"><b>${esc(a.action)}</b> · ${dateText(a.created_at)}<div class="muted">${esc(a.details||'بدون توضیح')}</div></div>`).join(""):'<span class="muted">هنوز اقدامی ثبت نشده است.</span>';$("commands").innerHTML=detail.commands.map(x=>`<div class="cmd"><div><b>${esc(x.title)}</b><div class="muted">${esc(x.description)}</div></div><div style="text-align:left"><code>${esc(x.command)}</code><div><span class="pill ${x.active?'':'off'}">${x.active?'فعال':'خاموش'}</span></div></div></div>`).join("");$("welcome").value=c.welcome_text||"";$("goodbye").value=c.goodbye_text||"";$("daily").value=c.daily_limit||0;$("maxtext").value=c.max_text_length||0;$("antispam").checked=!!c.anti_spam;}
+document.querySelectorAll(".tab").forEach(t=>t.onclick=()=>{document.querySelectorAll(".tab").forEach(x=>x.classList.toggle("active",x===t));["stats","commands","settings"].forEach(k=>$(`tab-${k}`).classList.toggle("hidden",k!==t.dataset.tab));});
+$("back").onclick=()=>{$("detailView").classList.add("hidden");$("listView").classList.remove("hidden");selected=null;};
+$("refresh").onclick=()=>selected?openGroup(selected):loadGroups();
+$("save").onclick=async()=>{try{const payload={welcome_text:$("welcome").value,goodbye_text:$("goodbye").value,daily_limit:Number($("daily").value||0),max_text_length:Number($("maxtext").value||0),anti_spam:$("antispam").checked};await api(`/api/groups/${selected}/settings`,{method:"POST",body:JSON.stringify(payload)});setNotice("تنظیمات با موفقیت ذخیره شد.","success");await openGroup(selected);}catch(e){setNotice(e.message,"error");}};
+loadGroups();
 </script>
-</body>
-</html>
+</body></html>
